@@ -1,0 +1,6 @@
+{
+  "name": "Evechain Entity Studio",
+  "description": "Production Web4 console for connecting to Evechain networks, creating signed Entities, discovering public Entities, and operating resident Agents with the Evechain Bots SDK.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
